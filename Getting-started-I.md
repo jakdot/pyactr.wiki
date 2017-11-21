@@ -528,4 +528,4 @@ Now we finally got somewhere. The trace shows that a key was pressed (at 0.5s). 
 
 Notice that we still have a loop here. Unlike in the previous cases, though, the loop does not block key presses from taking place.
 
-Ok, this does not look too bad, but it is not much realistic either. Our mind does not seem to be engaging in playing Memory, our mind is a maniac who keeps pressing the key 1 until the time runs out. This is not a game (unless you consider a repeated pressing of a "1" a game). How to make it look more like Memory? Read on.
+Ok, this does not look too bad, but it is not much realistic either. Our mind does not seem to be engaging in playing Memory, our mind is a maniac who keeps pressing the key 1 until the time runs out. This is not a game (unless you consider a repeated pressing of a "1" a game). How to make it look more like Memory? [Read on](https://github.com/jakdot/pyactr/wiki/Getting-started-II).
