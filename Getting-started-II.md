@@ -1,12 +1,12 @@
 # Model 3 - introduction to vision
 
-In the previous two examples we introduced a simple mind that tried to play Memory but instead of that, it just keeps hitting 1 until noone wanted to play with that crazy player anymore.
+In the [previous example](https://github.com/jakdot/pyactr/wiki/Getting-started-I) we introduced a simple mind that tried to play Memory but instead of that, it just keeps hitting 1 until noone wanted to play with that crazy player anymore.
 
-One problem is that our mind can enforce its wishes on the environment, but it cannot take any information from the environment. But playing Memory requires both.
+One problem is that our mind could enforce its wishes on the environment, but it could take any information from the environment. But playing Memory requires both.
 
-There is one way pyactr can take information from the environment, through its visual module.
+There is one way pyactr can take information from the environment, through its visual module. So let's add that module to our mind.
 
-To make it work, we have to initialize the model with an environment.
+To make it work, we first have to initialize the model with an environment.
 
 
 ```python
