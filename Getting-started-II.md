@@ -2,7 +2,7 @@
 
 In the [previous example](https://github.com/jakdot/pyactr/wiki/Getting-started-I) we introduced a simple mind that tried to play Memory but instead of that, it just keeps hitting 1 until noone wanted to play with that crazy player anymore.
 
-One problem is that our mind could enforce its wishes on the environment, but it could take any information from the environment. But playing Memory requires both.
+One problem is that our mind could enforce its wishes on the environment, but it could not take any information from the environment. But playing Memory requires both.
 
 There is one way pyactr can take information from the environment, through its visual module. So let's add that module to our mind.
 
